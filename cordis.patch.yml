@@ -1,0 +1,6 @@
+# Bundle patch: one row. The Host half is inert; all behavior lives in the
+# Client half declared by `dsh.client` in package.json.
+- insert:
+    - id: dsh-copy-code
+      name: dsh-copy-code
+      config: {}

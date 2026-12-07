@@ -1,0 +1,49 @@
+{
+  "name": "dsh-copy-code",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Click inline code or one line of a code block in the DSH Web GUI to copy it.",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  },
+  "license": "MIT",
+  "author": "a876691666",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/a876691666/dsh-copy-code.git"
+  },
+  "homepage": "https://github.com/a876691666/dsh-copy-code#readme",
+  "bugs": {
+    "url": "https://github.com/a876691666/dsh-copy-code/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin"
+  ],
+  "engines": {
+    "node": ">=20"
+  }
+}
